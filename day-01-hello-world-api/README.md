@@ -27,8 +27,8 @@ FastAPI is a modern Python web framework designed for high performance, automati
 
 ## Project Structure
 
-```
-.
+```text
+day-01-hello-world-api
 ├── greet.py       # Application entry point
 └── README.md      # Project documentation
 ```
@@ -67,11 +67,13 @@ python -m venv venv
 Activate the environment:
 
 - macOS/Linux:
+
 ```bash
 source venv/bin/activate
 ```
 
 - Windows:
+
 ```bash
 venv\Scripts\activate
 ```
@@ -93,12 +95,14 @@ uvicorn greet:app --reload
 ```
 
 Parameters:
+
 - `greet` refers to the filename (`greet.py`)
 - `app` is the FastAPI application instance
 - `--reload` enables auto-reload during development
 
 The application will be available at:
-```
+
+```text/url
 http://127.0.0.1:8000
 ```
 
@@ -124,8 +128,8 @@ Returns a simple greeting message.
 
 FastAPI automatically generates interactive API documentation:
 
-- Swagger UI: http://127.0.0.1:8000/docs
-- ReDoc: http://127.0.0.1:8000/redoc
+- Swagger UI: <http://127.0.0.1:8000/docs>
+- ReDoc: <http://127.0.0.1:8000/redoc>
 
 These interfaces allow you to test endpoints directly from the browser.
 
