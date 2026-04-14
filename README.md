@@ -12,7 +12,7 @@ Each project is intentionally small and focused, with an emphasis on clarity, co
 ## Objectives
 
 - Build a strong foundation in FastAPI and backend development
-- Learn by implementing concepts through daily projects
+- Learn core HTTP methods and their usage in APIs
 - Develop clean, production-oriented coding practices
 - Prepare for building scalable systems and AI-powered backend services
 
@@ -20,10 +20,12 @@ Each project is intentionally small and focused, with an emphasis on clarity, co
 
 ## Learning Approach
 
-- Daily project-based learning
-- Incremental complexity (from basics to advanced topics)
-- Consistent structure across all projects
-- Reflection and documentation for each implementation
+- Daily project-based learning  
+- Incremental complexity (from basics to advanced topics)  
+- Focus on one concept at a time for clarity  
+- Consistent structure across all projects  
+- Compare multiple approaches where applicable  
+- Document learnings and design decisions  
 
 ---
 
@@ -38,7 +40,18 @@ fastapi-learning-journey/
 │   ├── greet.py
 │   └── README.md
 │
-├── day-02-.../
+├── day-02-path-and-query-params/
+│   ├── greet_v1_multiple_routes.py
+│   ├── greet_v2_single_endpoint.py
+│   └── README.md
+│
+├── day-03-post-method/
+│   └── ...
+│
+├── day-04-put-method/
+│   └── ...
+│
+├── day-05-delete-method/
 │   └── ...
 │
 └── ...
@@ -53,8 +66,11 @@ Each folder represents one day and one focused concept.
 | Day | Topic | Project | Status |
 |-----|------|--------|--------|
 | 01  | FastAPI Basics | Hello World API | Completed |
-| 02  | Routing and Parameters | TBD | Planned |
-| 03  | Request Validation | TBD | Planned |
+| 02  | GET Method (Path & Query Params) | Parameterized Greeting API (v1 vs v2) | Completed |
+| 03  | POST Method | TBD | Planned |
+| 04  | PUT Method | TBD | Planned |
+| 05  | DELETE Method | TBD | Planned |
+| 06  | Request Validation (Pydantic) | TBD | Planned |
 
 ---
 
@@ -62,15 +78,17 @@ Each folder represents one day and one focused concept.
 
 This journey will progressively cover:
 
-- FastAPI fundamentals
-- Routing and request handling
-- Query and path parameters
-- Request validation with Pydantic
-- Dependency injection
-- Database integration
-- Authentication and authorization
-- Asynchronous programming
-- API design best practices
+- FastAPI fundamentals  
+- GET requests (path and query parameters)  
+- POST requests (request body handling)  
+- PUT requests (updating resources)  
+- DELETE requests (removing resources)  
+- Request validation with Pydantic  
+- Dependency injection  
+- Database integration  
+- Authentication and authorization  
+- Asynchronous programming  
+- API design best practices  
 
 ---
 
@@ -79,19 +97,32 @@ This journey will progressively cover:
 Navigate to a specific project folder and run:
 
 ```bash
+uvicorn <filename>:app --reload
+```
+
+Example:
+
+```bash
 uvicorn greet:app --reload
 ```
 
-Replace `greet` with the appropriate filename if different.
+Then open:
+
+```
+http://127.0.0.1:8000/docs
+```
+
+to access the interactive Swagger UI.
 
 ---
 
 ## Development Principles
 
-- Keep implementations minimal but correct
-- Prefer clarity over cleverness
-- Build incrementally and refactor when needed
-- Document learnings alongside code
+- Keep implementations minimal but correct  
+- Prefer clarity over cleverness  
+- Focus on one concept at a time  
+- Build incrementally and refactor when needed  
+- Document learnings alongside code  
 
 ---
 
@@ -99,10 +130,10 @@ Replace `greet` with the appropriate filename if different.
 
 This repository is a foundational step toward:
 
-- Building production-grade backend systems
-- Integrating AI capabilities into APIs
-- Developing agent-based architectures
-- Designing scalable and maintainable services
+- Building production-grade backend systems  
+- Integrating AI capabilities into APIs  
+- Developing agent-based architectures  
+- Designing scalable and maintainable services  
 
 ---
 
